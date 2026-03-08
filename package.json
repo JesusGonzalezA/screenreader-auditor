@@ -1,0 +1,50 @@
+{
+    "name": "screenreader-audit",
+    "version": "1.0.0",
+    "description": "MCP server for automated screen reader accessibility auditing with AI agents",
+    "type": "module",
+    "main": "dist/index.js",
+    "bin": {
+        "screenreader-audit": "dist/index.js"
+    },
+    "files": [
+        "dist"
+    ],
+    "scripts": {
+        "build": "tsup",
+        "dev": "tsx src/index.ts",
+        "check": "biome check .",
+        "check:fix": "biome check --fix .",
+        "test": "vitest run",
+        "test:watch": "vitest",
+        "prepare": "npm run build"
+    },
+    "keywords": [
+        "mcp",
+        "screen-reader",
+        "accessibility",
+        "a11y",
+        "voiceover",
+        "nvda",
+        "guidepup",
+        "audit",
+        "wcag"
+    ],
+    "author": "https://github.com/JesusGonzalezA",
+    "license": "GPL-3.0",
+    "engines": {
+        "node": ">=18"
+    },
+    "devDependencies": {
+        "@biomejs/biome": "2.4.5",
+        "@types/node": "^25.3.3",
+        "tsup": "^8.5.1",
+        "tsx": "^4.21.0",
+        "typescript": "^5.9.3",
+        "vitest": "^4.0.18"
+    },
+    "dependencies": {
+        "@guidepup/guidepup": "0.24.1",
+        "@modelcontextprotocol/sdk": "1.27.1"
+    }
+}
